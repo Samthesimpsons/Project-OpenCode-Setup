@@ -1,0 +1,7 @@
+{
+ "focus_brands": {
+  "Henkel": ["Schwarzkopf Professional", "Igora", "BC Bonacure|Bonacure", "OSiS+", "Essensity", "BLONDME|Blond Me", "Oil Ultime", "SEAH", "Silhouette", "Supreme Keratin", "tbh", "FIBREPLEX", "Joico", "Kenra", "Alterna", "Sexy Hair|SexyHair", "Authentic Beauty Concept", "Pravana", "#mydentity", "Indola", "STMNT Grooming Goods|STMNT"],
+  "Henkel competitor": ["Kérastase", "L'Oréal Professionnel|L'Oreal Professional", "Olaplex", "Davines", "Aveda"]
+ },
+ "focus_parents": ["Schwarzkopf", "Henkel", "L'Oréal"]
+}

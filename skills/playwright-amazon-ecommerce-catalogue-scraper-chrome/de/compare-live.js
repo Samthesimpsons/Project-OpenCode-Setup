@@ -1,0 +1,9 @@
+// Smoke test for the results page: compares the live page with a fetched copy, as the listing job reads it.
+// organicDiffAt and fieldDiffs must be empty. adSlotsSame can be false: Amazon changes the ads at each load, and some loads have no ads at all.
+(async () => { checkSession(document); const live = readTiles(document), r = await listPage({ url: location.href }, +(new URL(location.href).searchParams.get('page') || 1)), S = t => t.map(x => x.placement[0]).join('');
+  const org = t => t.filter(x => x.placement === 'Organic'), a = org(live), b = org(r.tiles), by = Object.fromEntries(b.map(x => [x.product_id, x])), diffs = [];
+  for (const x of a) { const y = by[x.product_id]; if (y) for (const k of ['name', 'price', 'original_price', 'unit_price', 'rating', 'review_count', 'sold_recent', 'offer_low']) if (String(x[k]) !== String(y[k])) diffs.push([x.product_id, k, x[k], y[k]]); }
+  const empty = {}; for (const k of Object.keys(b[0] || {})) { const n = b.filter(x => x[k] === null || x[k] === '' || x[k] === 0 || (Array.isArray(x[k]) && !x[k].length)).length; if (n) empty[k] = n; }
+  return JSON.stringify({ total: r.total, pages: r.pages, live: live.length, fetched: r.tiles.length, ads: r.tiles.length - b.length, adSlotsSame: S(live) === S(r.tiles), organicDiffAt: a.map((x, i) => b[i] && x.product_id === b[i].product_id ? 0 : i + 1).filter(Boolean), fieldDiffs: diffs, emptyOfOrganic: empty,
+    noPriceButEuro: [...document.querySelectorAll('[data-component-type="s-search-result"][data-asin]')].filter(t => { const x = live.find(v => v.product_id === t.dataset.asin); return x && x.price === '' && !x.offer_low && /\d\s?€/.test(ECX.txt(t)); }).map(t => t.dataset.asin),
+    promotions: [...new Set(r.tiles.flatMap(x => x.promotions))], badges: [...new Set(r.tiles.flatMap(x => x.badges))] }); })()

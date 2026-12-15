@@ -1,0 +1,82 @@
+{
+  "providers": {
+    "claude-agent": {
+      "models": {
+        "claude-fable-5-2": {
+          "modelID": "claude-fable-5",
+          "name": "Fable 5 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "claude-fable-5-1-2": {
+          "modelID": "claude-fable-5-1",
+          "name": "Fable 5.1 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "claude-haiku-4-5-20251001-2": {
+          "modelID": "claude-haiku-4-5-20251001",
+          "name": "Haiku 4.5 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "claude-opus-4-6-2": {
+          "modelID": "claude-opus-4-6",
+          "name": "Opus 4.6 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "claude-opus-4-7-2": {
+          "modelID": "claude-opus-4-7",
+          "name": "Opus 4.7 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "claude-opus-4-8-2": {
+          "modelID": "claude-opus-4-8",
+          "name": "Opus 4.8 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "claude-opus-5-2": {
+          "modelID": "claude-opus-5",
+          "name": "Opus 5 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "claude-sonnet-4-6-2": {
+          "modelID": "claude-sonnet-4-6",
+          "name": "Sonnet 4.6 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "claude-sonnet-5-2": {
+          "modelID": "claude-sonnet-5",
+          "name": "Sonnet 5 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "fable-2": {
+          "modelID": "fable",
+          "name": "Fable 5.2 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "haiku-2": {
+          "modelID": "haiku",
+          "name": "Haiku 5.5 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "opus-2": {
+          "modelID": "opus",
+          "name": "Opus 5.5 (Account 2)",
+          "settings": { "configDir": "~/.claude-2" }
+        },
+        "sonnet-2": {
+          "modelID": "sonnet",
+          "name": "Sonnet 5.5 (Account 2)",
+          "settings": {
+            "configDir": "~/.claude-2"
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    "github:vercel/vercel-plugin"
+  ],
+  "instructions": [
+    "~/.config/opencode/instructions/git-attribution.md"
+  ]
+}

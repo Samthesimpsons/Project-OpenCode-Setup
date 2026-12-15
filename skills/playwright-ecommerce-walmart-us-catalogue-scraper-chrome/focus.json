@@ -1,0 +1,35 @@
+{
+ "focus_brands": {
+  "Hershey": ["Reese's|Reeses", "Kit Kat|KitKat", "Jolly Rancher", "Hershey's Kisses|Hershey Kisses|Hersheys Kisses|=Kisses", "Twizzlers", "Ice Breakers|IceBreakers", "Rolo", "Milk Duds", "Whoppers", "Almond Joy", "=York|York Peppermint|York Dark Chocolate Peppermint", "Shaq-A-Licious|Shaq A Licious", "Breath Savers", "Kissables", "Mounds", "Heath", "PayDay|Pay Day", "Good & Plenty|Good and Plenty", "Brookside", "Lily's|Lilys", "Krackel", "Mr. Goodbar|Mr Goodbar", "Take5|Take 5 Candy Bar|=Take 5", "Whatchamacallit", "=Zero|Zero Candy Bar|Zero Bar", "5th Avenue", "Bubble Yum", "Cadbury", "SkinnyPop|Skinny Pop", "Pirate's Booty|Pirates Booty", "Dot's Homestyle Pretzels|Dots Pretzels|Dot's Pretzels", "=ONE|ONE Protein Bar", "Hershey's|Hershey|Hersheys|The Hershey Company"],
+  "Mars": ["M&M's|M&Ms|M&M|M & M's", "Snickers", "Skittles", "Twix", "Starburst", "=Dove|Dove Chocolate|Dove Promises|Dove Milk Chocolate|Dove Dark Chocolate", "Milky Way", "Life Savers|LifeSavers", "Altoids", "=Extra|Extra Gum|Extra Chewing Gum|Extra Sugar Free|Extra Polar Ice|Extra Spearmint|Extra Peppermint|Extra Refreshers"],
+  "Ferrara": ["Nerds", "Trolli"],
+  "Mondelēz": ["Sour Patch Kids|Sour Patch", "Swedish Fish"],
+  "Haribo": ["Haribo"],
+  "Lindt & Sprüngli": ["Lindt|Lindor", "Ghirardelli", "Russell Stover"],
+  "Ferrero": ["Kinder", "Ferrero Rocher|Ferrero Collection|Rocher", "Butterfinger", "=Crunch|Nestle Crunch|Crunch Bar|Crunch Fun Size|Crunch Minis|Crunch Milk Chocolate", "Tic Tac|TicTac"],
+  "Albanese": ["Albanese"],
+  "Storck": ["Werther's Original|Werthers Original|Werther's|Werthers"],
+  "Perfetti Van Melle": ["Airheads|Air Heads", "Mentos"],
+  "Morinaga": ["Hi-Chew|Hi Chew|HiChew"],
+  "American Licorice Company": ["Red Vines"],
+  "Walmart": ["Great Value"]
+ },
+ "focus_parents": [
+  "Mars",
+  "Mars Wrigley",
+  "Wrigley",
+  "Wrigley's",
+  "Ferrara",
+  "Ferrero",
+  "Mondelez",
+  "Mondelēz",
+  "Nestle",
+  "Nestlé",
+  "Lindt & Sprungli",
+  "Storck",
+  "Perfetti Van Melle",
+  "Morinaga",
+  "American Licorice",
+  "American Licorice Company"
+ ]
+}

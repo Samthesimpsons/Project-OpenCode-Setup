@@ -1,0 +1,210 @@
+# Brands that finish.py looks for in product names. One brand per line; aliases after |. The first name is the name in the workbook.
+# "^" = only at the start of the name (for a common word). "~" = reseller or own label: used only when the name has no other brand.
+# Aliases also map the manufacturer field, for example "Healthy Boy Brand" to "Healthy Boy". Do not add "KK": it can be Kikkoman or Kreyenhop & Kluge.
+Kikkoman
+Lee Kum Kee|LKK|LEEKUMKEE
+Yamasa
+YAMASAN KYOTO UJI|Yamasan
+Bamboo Garden
+Healthy Boy|Healthy Boy Brand|Healty Boy
+Arche
+Clearspring
+^Lima|LimaFood|- LIMA
+Sempio
+Pearl River Bridge|PRB|P.R.B.
+Conimex
+Go-Tan|Go Tan|GoTan
+Flying Goose
+Otafuku|Otakfuku
+Saitaku
+Reishunger
+Alnatura
+Alpro
+Amoy
+ABC|^ABC Süße
+A Trade Mark
+Allgroo|All Groo
+Altes Gewürzamt
+Asia Kitchen|Asien Küche
+asiafoodland
+Ayuko
+Azafran
+Bachan's
+Bali Kitchen
+Ben's Original
+Bibigo
+Bioasia|Bio Asia 150ml
+Blue Dragon
+Bodylab24
+Bragg
+Bremer Gewürzhandel
+Bull-Dog|Bulldog
+by Amazon
+Byodo
+Cabilock
+Chin-Su|Chinsu
+Ching's|Chings
+Cholimex
+^Cock|Cock Brand
+Daisho
+Dek Som Boon|Dek Som Boon Co.|Deksomboon
+Develey
+^Diamond|To Go Diamond
+Ebara
+Emma Basic
+Fairtrade Original
+Flower Brand|^FLOWER Ketjap
+Foodin
+^Fuchs
+Gepp's|Gepp‘s
+Golden Boat
+Haday
+Hanamaruki
+He-Ju
+Heinz
+Hela
+hellotaste
+Hensslers
+Hinode
+HistaFood
+House Foods|^House Japan|House Java|Vermont Curry
+I Love Spicy
+Igarashi Seimen
+Ita-San|Ita San
+Jiang Hu Quan|JHQ
+K-Seafood Pavilion
+Kaki Tiga
+Kattus
+Kay Li
+Kewpie
+Kichouse
+Kichvoe
+Kingoma
+Kishibori Shoyu|Kishibori
+Kizakura
+Knorr
+Korean Street
+Kühne
+Lao Gan Ma
+Lien Ying
+Lobo
+Luxshiny
+Mae Krua|Maekrua
+MaeMai
+Maggi
+Marks & Spencer
+Marukin
+Marukome
+Megachef|Mgachef
+Mipcase
+^Miyako
+Miyata
+Momoya
+Morita
+Mr. Wu|MR.WU
+Musubi Japan
+Natumi
+Nature's Charm
+Ninben
+Nippon Shokken
+Nissin
+Obento
+Ohsawa
+Ounona
+Oyakata
+Pantai
+Pietro
+Pipkin
+Rabeko
+Red Boat|Redboat
+S&B|S & B|Golden Curry
+Naturgreen
+Ve Wong
+Samyang
+Sauce Grandmaster
+Shibanuma
+Shinjyo
+Silver Swan|Silverswan
+Solnatural
+Stay Spiced
+Suzi Wan
+Tabasco
+Tai Shan
+Takesan
+Tastrip
+TerraSana
+Thai Dancer|TD Sukiyaki
+Thomy
+Thoughtfully
+Timber Taste
+Tomami
+TomYang
+UFC
+^Umami Bio|^Umami Japanische|^Umami Japanischer|^Umami Hondashi|^Umami Dashi|^Umami Japan|^Umami Hon|^Umami Kuzu|^Umami Mirin|^Umami Miso|^Umami Ponzu|^Umami Shiro|^Umami Soja|^Umami Teriyaki
+Uni-Eagle
+Upkoch
+Urban Merchants
+Datu Puti
+Vilgain
+Vitaquell
+Wan Kwai|WanKwai
+Wasabi-O|Wasabi O
+Wiberg
+Yakso
+^Yama
+Yamaroku
+Yardwe
+Yondu
+Zauber der Gewürze
+1mal1japan
+Nagatanien
+FZ Organic Food|Holzfassgeist
+Smokehouse
+Green Essence
+~Yoaxia
+~Papa Vo
+~Pamai Pai
+~OG Asia
+Samskara
+RASO Naturprodukte|RASO
+Mizkan
+Danival
+Tomasu
+Haitian
+Kokki Djawa
+Kellogg's|Kelloggs
+Deep Ocean
+Kimlan
+Golden Turtle
+Shoda
+Hokkai
+Kingzest
+Sacchi Tartufi
+Joppie
+Remia
+Dittmann
+Hikari Miso|Hikari
+Mishima Yukari
+Ajumma Republic
+Futaba
+^A-One
+Asian Home Gourmet|Asian Home
+Khao Shong
+Rinatura
+Transgourmet|Trans Gourmet|TGQ
+Altenburger
+Ottogi
+Goong
+Enso
+Blue Hog
+Haiyin Bridge|Hayin Bridge|Hayin
+Squid Brand|Squid Fischsauce
+K Papa
+Nongshim|Nong Shim
+Exotic Food
+Biona|Biona Organic Ltd.
+Jambo Africa
+Sabita
+Madam Pum
+Keto Chef
+CJ Foods|^CJ

@@ -1,0 +1,36 @@
+# Values of Kaufland's manufacturer field that are not a brand: importers, resellers, parent companies and "other". finish.py never uses them as a brand.
+# One per line. A line matches the start of the manufacturer, without case and punctuation.
+Sonstige
+Heuschen & Schrouff
+gustiamo
+TSI Consumer Goods
+Heroes Inc
+Rila
+Importhaus Wilms
+Dunekacke & Wilms
+Kreyenhop & Kluge
+SSP Konsumgueter
+Yan Wal Yun
+Mars Food
+Develey Senf & Feinkost
+Asia Express Food
+JFC
+Nutri Asia
+Guangdong Foodstuffs
+Semy Top
+Eatate
+Bioplanet
+Selgros
+USY
+WAN
+Markenlos
+Merkloos
+OEM
+Frölich & Kaufmann
+Oriental Merchant
+Biogo
+momogo
+Brak danych
+HoReCa
+EasyCookAsia
+Importeur
